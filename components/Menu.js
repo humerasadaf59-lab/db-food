@@ -38,7 +38,7 @@ export function Categories() {
         <div className="cats">
           {categories.map((c, i) => (
             <Reveal as="a" key={c.id} href={`#cat-${c.id}`} className="cat" delay={i * 70}>
-              <span className="emo">{c.emoji}</span>
+              <img src={c.image} alt={c.name} className="cat-img" />
               <h3>{c.name}</h3>
               <p>{c.blurb}</p>
               <small>{c.items.length} items</small>
