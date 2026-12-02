@@ -17,8 +17,10 @@ export default function Hero() {
           <div className="plate" aria-hidden="true">
             <div className="ring" />
             <img src="/logo.png" alt="" className="plate-logo" width="260" height="260" />
-            <span className="fl f1">🍔</span><span className="fl f2">🌯</span>
-            <span className="fl f3"🍗</span><span className="fl f4">🍔</span>
+  <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" className="fl f1" alt="" />
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=200" className="fl f2" alt="" />
+<img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=200" className="fl f3" alt="" />
+<img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=200" className="fl f4" alt="" />
           </div>
         </div>
       </section>
