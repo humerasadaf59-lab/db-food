@@ -23,7 +23,7 @@ export const site = {
 // best: true lists an item under "Best sellers".
 export const categories = [
   {
-    id: "burgers", name: "Burgers", emoji: "🍔", blurb: "Shami and chicken burgers, stacked high.",
+     id: "burgers", name: "Burgers", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80", blurb: "Shami and chicken burgers, stacked high.",
     items: [
       { name: "Shami Burger", price: 150, best: true },
       { name: "Double Shami Burger", price: 200 },
@@ -32,7 +32,7 @@ export const categories = [
     ],
   },
   {
-    id: "shawarma", name: "Shawarma", emoji: "🌯", blurb: "Wrapped fresh, from small to platter.",
+    id: "shawarma", name: "Shawarma", image: "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&q=80", blurb: "Wrapped fresh, from small to platter.",
     items: [
       { name: "Small Shawarma", price: 150 },
       { name: "Large Shawarma", price: 200, best: true },
@@ -40,8 +40,7 @@ export const categories = [
       { name: "Zinger Shawarma", price: 330, best: true },
     ],
   },
-  {
-    id: "rolls", name: "Zinger & Paratha Rolls", emoji: "🍗", blurb: "Crispy zinger burgers and paratha rolls.",
+  { id: "rolls", name: "Zinger & Paratha Rolls", image: "https://images.unsplash.com/photo-1562967914-608f82629710?w=400&q=80", blurb: "Crispy zinger burgers and paratha rolls.",
     items: [
       { name: "Zinger Burger Medium", price: 350 },
       { name: "Zinger Burger Jumbo", price: 450 },
@@ -51,7 +50,7 @@ export const categories = [
     ],
   },
   {
-    id: "drinks", name: "Cold Drinks", emoji: "🥤", blurb: "Ice-cold, in every size.",
+    id: "drinks", name: "Cold Drinks", image: "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80", blurb: "Ice-cold, in every size.",
     items: [
       { name: "1.5 Litre Pepsi + Dew", price: 200 },
       { name: "Jumbo 2 Litre", price: 250 },
